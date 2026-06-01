@@ -1,0 +1,3 @@
+[REG-TX1001] Cliente transfiere para pago de prestamo REF-99482 sin inconvenientes.
+[REG-TX1002] Error en el primer intento de transferencia, el cliente reintenta por home banking.
+[REG-TX1003] Transferencia retenida para verificacion de seguridad en cuenta destino.

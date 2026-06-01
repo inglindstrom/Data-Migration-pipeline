@@ -1,0 +1,5 @@
+id_transaccion,cuenta_origen,cuenta_destino,monto,fecha_transaccion,categoria_monto,referencia_prestamo,comentario_limpio
+TX1002,54321,9876,500000.0,2026-05-30 10:15:00,Estandar,,"[REG-TX1002] Error en el primer intento de transferencia, el cliente reintenta por home banking."
+TX1001,12345,67890,1500000.0,2026-05-30 10:00:00,Alto Valor,99482,[REG-TX1001] Cliente transfiere para pago de prestamo REF-99482 sin inconvenientes.
+TX1003,11223,44556,,2026-05-30 11:00:00,Requiere Revision,,[REG-TX1003] Transferencia retenida para verificacion de seguridad en cuenta destino.
+TX1002,54321,9876,550000.0,2026-05-30 10:20:00,Estandar,,"[REG-TX1002] Error en el primer intento de transferencia, el cliente reintenta por home banking."
